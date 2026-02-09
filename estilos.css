@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+}
+
+/* Títulos */
+.titulo-principal {
+    color: #1e90ff;
+    font-size: 40px;
+}
+
+.titulo-secundario {
+    color: #28a745;
+    font-size: 30px;
+}
+
+.titulo-terciario {
+    color: #ff6347;
+    font-size: 26px;
+}
+
+/* Imagen */
+.imagen {
+    width: 300px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+/* Botón */
+.boton {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #444;
+}
